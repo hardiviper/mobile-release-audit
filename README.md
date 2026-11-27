@@ -129,4 +129,4 @@ PRs welcome: new checks (with detection hints and severity), framework notes, fa
 
 ## License
 
-MIT (see `LICENSE`; replace the copyright holder before publishing).
+MIT
